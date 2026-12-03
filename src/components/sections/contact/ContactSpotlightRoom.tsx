@@ -6,6 +6,7 @@ type ContactSpotlightRoomProps = {
   title: string;
   description: string;
   email: string;
+  phone?: string;
   cta: { text: string; href: string };
   roomSrc: string;
   roomAlt: string;
@@ -16,7 +17,7 @@ const SPOT_STOPS = [0, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.7, 1];
 const SPOT_FOLLOW = 0.16;
 const spotFactor = (t: number) => SPOT_FLOOR + (1 - SPOT_FLOOR) * Math.pow(1 - Math.min(1, t), 4);
 
-const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, roomAlt }: ContactSpotlightRoomProps) => {
+const ContactSpotlightRoom = ({ label, title, description, email, phone, cta, roomSrc, roomAlt }: ContactSpotlightRoomProps) => {
   const sectionRef = useRef<HTMLElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
@@ -152,6 +153,14 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
           >
             {email}
           </a>
+          {phone && (
+            <a
+              href={`tel:${phone.replace(/\s+/g, "")}`}
+              className="rounded-full border border-white/25 px-7 py-3.5 text-sm font-medium text-white backdrop-blur-sm transition-colors duration-300 hover:bg-white/10"
+            >
+              {phone}
+            </a>
+          )}
         </div>
       </div>
     </section>

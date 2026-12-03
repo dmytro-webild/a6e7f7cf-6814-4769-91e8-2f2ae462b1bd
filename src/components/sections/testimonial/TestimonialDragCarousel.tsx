@@ -6,9 +6,10 @@ import MarkerText from "@/components/kit/MarkerText";
 
 type Testimonial = {
   quote: string;
-  name: string;
-  role: string;
-  imageSrc: string;
+  title?: string;
+  name?: string;
+  role?: string;
+  imageSrc?: string;
   imageAlt?: string;
   link?: { text: string; href: string };
 };
@@ -114,29 +115,44 @@ const TestimonialDragCarousel = ({ label, title, description, items, cta, dragTe
             viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             variants={{ hidden: {}, shown: { transition: { staggerChildren: 0.08 } } }}
             className="flex gap-4 pl-6 md:gap-[1vw] md:pl-[10vw] [&>*:last-child]:mr-6 md:[&>*:last-child]:mr-[10vw]">
-            {items.map((item) => (
-              <motion.article key={item.name} className="relative flex min-h-[28rem] w-[min(24rem,82vw)] shrink-0 select-none flex-col overflow-hidden rounded-[1.5rem] p-8 md:min-h-[max(28vw,24rem)] md:w-[max(26vw,20rem)] md:p-[2.25vw] bg-white/[0.025] shadow-[inset_0_0_0_1px_rgba(255,255,255,0.075),inset_0_0_5vw_rgba(255,255,255,0.05)] bg-[radial-gradient(140%_107%_at_50%_10%,transparent_40%,rgba(255,255,255,0.05)_75%,rgba(255,255,255,0.1)_100%)] transition-colors duration-500 hover:bg-white/[0.05]" variants={card}>
+            {items.map((item, idx) => (
+              <motion.article key={item.title ?? item.name ?? idx} className="relative flex min-h-[28rem] w-[min(24rem,82vw)] shrink-0 select-none flex-col overflow-hidden rounded-[1.5rem] p-8 md:min-h-[max(28vw,24rem)] md:w-[max(26vw,20rem)] md:p-[2.25vw] bg-white/[0.025] shadow-[inset_0_0_0_1px_rgba(255,255,255,0.075),inset_0_0_5vw_rgba(255,255,255,0.05)] bg-[radial-gradient(140%_107%_at_50%_10%,transparent_40%,rgba(255,255,255,0.05)_75%,rgba(255,255,255,0.1)_100%)] transition-colors duration-500 hover:bg-white/[0.05]" variants={card}>
                 <div aria-hidden="true" className="pointer-events-none absolute inset-0 [background-image:linear-gradient(to_right,rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.05)_1px,transparent_1px)] [background-position:center] [background-size:5.2vw_5.2vw] [mask-composite:intersect] [mask-image:linear-gradient(to_right,transparent,#000_10%,#000_90%,transparent),linear-gradient(to_bottom,transparent,#000_10%,#000_90%,transparent)]" />
                 <div className="relative z-10 flex h-full flex-col justify-between gap-6">
-                  <div className="flex items-start justify-between gap-4">
-                    <div className="relative size-20 shrink-0 overflow-hidden rounded-full bg-[#111] shadow-[inset_0_0_0_1px_rgba(255,255,255,0.075)] md:size-[5.5vw]">
-                      <img src={item.imageSrc} alt={item.imageAlt ?? item.name} draggable={false} loading="lazy" decoding="async" className="size-full object-cover grayscale-[0.25]" />
+                  {(item.imageSrc || item.link) && (
+                    <div className="flex items-start justify-between gap-4">
+                      {item.imageSrc && (
+                        <div className="relative size-20 shrink-0 overflow-hidden rounded-full bg-[#111] shadow-[inset_0_0_0_1px_rgba(255,255,255,0.075)] md:size-[5.5vw]">
+                          <img src={item.imageSrc} alt={item.imageAlt ?? item.name ?? ""} draggable={false} loading="lazy" decoding="async" className="size-full object-cover grayscale-[0.25]" />
+                        </div>
+                      )}
+                      {item.link && (
+                        <a
+                          href={item.link.href}
+                          className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-white/12 bg-white/[0.04] px-3 py-1.5 text-xs text-white/80 transition-colors duration-300 hover:border-white/30 hover:bg-white/10 hover:text-white"
+                        >
+                          {item.link.text}
+                          <ArrowUpRight className="size-3.5" />
+                        </a>
+                      )}
                     </div>
-                    {item.link && (
-                      <a
-                        href={item.link.href}
-                        className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-white/12 bg-white/[0.04] px-3 py-1.5 text-xs text-white/80 transition-colors duration-300 hover:border-white/30 hover:bg-white/10 hover:text-white"
-                      >
-                        {item.link.text}
-                        <ArrowUpRight className="size-3.5" />
-                      </a>
+                  )}
+                  <div className="flex flex-col gap-3">
+                    {item.title && (
+                      <h3 className="font-(family-name:--font-heading) text-[clamp(1.5rem,2vw,2.25rem)] leading-[1.1] text-white">
+                        {item.title}
+                      </h3>
                     )}
+                    <p className="font-(family-name:--font-heading) text-[clamp(1.2rem,1.4vw,1.5rem)] leading-[1.25] text-white/85">
+                      {item.name ? `“${item.quote}”` : item.quote}
+                    </p>
                   </div>
-                  <p className="font-(family-name:--font-heading) text-[clamp(1.35rem,1.6vw,1.75rem)] leading-[1.15] text-white/90">“{item.quote}”</p>
-                  <div className="flex flex-col gap-0.5 border-t border-white/10 pt-4">
-                    <p className="text-sm font-medium text-white">{item.name}</p>
-                    <p className="text-sm text-white/50">{item.role}</p>
-                  </div>
+                  {item.name && (
+                    <div className="flex flex-col gap-0.5 border-t border-white/10 pt-4">
+                      <p className="text-sm font-medium text-white">{item.name}</p>
+                      {item.role && <p className="text-sm text-white/50">{item.role}</p>}
+                    </div>
+                  )}
                 </div>
               </motion.article>
             ))}
