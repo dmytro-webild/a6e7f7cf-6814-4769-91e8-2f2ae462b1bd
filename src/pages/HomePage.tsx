@@ -29,29 +29,29 @@ export default function HomePage() {
           ]}
           intro={{
             title: "Oorloff & Son",
-            description: "A father-and-son web studio in Melbourne. We build websites for local businesses."
+            description: "A father-and-son web studio in Melbourne (Dad has 14 years as a software engineer) building websites for local businesses like cafes, garages, tradies and salons, handed over ready to go."
           }}
           chapters={[
             {
               index: "01",
-              title: "Every screen is a site we shipped.",
-              description: "Watches, cars, coffee, safaris, hotels. Every one of them is live.",
+              title: "Example styles we can build for you.",
+              description: "Explore website styles designed for local Melbourne businesses like cafes, garages, tradies, and salons.",
               from: 0.14,
               to: 0.32,
               align: "left"
             },
             {
               index: "02",
-              title: "Scroll faster. The walls keep up.",
-              description: "Dive and the screens spin with you. Climb back up and they turn the other way.",
+              title: "Scroll faster. The styles keep moving.",
+              description: "Dive in to see layouts, typography, and motion tailored to your industry.",
               from: 0.36,
               to: 0.54,
               align: "right"
             },
             {
               index: "03",
-              title: "At the bottom, there's room for one more.",
-              description: "Yours.",
+              title: "At the bottom, there's room for your business.",
+              description: "Handed over ready to go.",
               from: 0.58,
               to: 0.72,
               align: "left"
@@ -66,58 +66,58 @@ export default function HomePage() {
       <div id="services" data-webild-section="ServicesParticleBento" data-webild-section-id="ServicesParticleBento-1" data-section="services" data-scene>
         <ServicesParticleBento
           label="Services"
-          title="What we build"
-          description="One studio for everything your site needs, from the first sketch to the thousandth visitor."
+          title="What we do"
+          description="Everything your local business needs for a standalone web presence, handed over ready to go."
           items={[
             {
               title: "Web design",
-              description: "Sites that look like nobody else's. Art direction, layouts and motion, designed screen by screen.",
+              description: "Custom layouts and art direction for local businesses — cafes, garages, tradies, salons, and local shops.",
               tags: [
-                "Art direction",
-                "UI design",
-                "Motion"
+                "Custom design",
+                "Mobile layout",
+                "Brand styling"
               ],
               icon: "browser"
             },
             {
               title: "Development",
-              description: "Fast, accessible builds on modern stacks. Animations that hold sixty frames.",
+              description: "Fast, reliable builds backed by 14 years of software engineering experience. Clean code built to last.",
               tags: [
-                "Next.js",
-                "WebGL",
-                "CMS"
+                "Clean code",
+                "Fast loading",
+                "14 yrs exp"
               ],
               icon: "code"
             },
             {
-              title: "Brand identity",
-              description: "Names, logos, type and colour that carry from the homepage to the business card.",
+              title: "Domain and hosting setup",
+              description: "We configure your domain registration, DNS, SSL security, and hosting so your site is handed over ready to go.",
               tags: [
-                "Logo",
-                "Visual system",
-                "Guidelines"
-              ],
-              icon: "nib"
-            },
-            {
-              title: "E-commerce",
-              description: "Stores built to sell. Product pages and checkouts that turn browsers into buyers.",
-              tags: [
-                "Shopify",
-                "Checkout",
-                "Conversion"
+                "Domain setup",
+                "Hosting",
+                "SSL security"
               ],
               icon: "bag"
             },
             {
-              title: "SEO & growth",
-              description: "Search, analytics and steady experiments so the site keeps earning after launch.",
+              title: "Local SEO",
+              description: "Optimised to make sure local Melbourne customers find your business on Google Search and Maps.",
               tags: [
-                "SEO",
-                "Analytics",
-                "A/B testing"
+                "Google ranking",
+                "Local search",
+                "Google Maps"
               ],
               icon: "growth"
+            },
+            {
+              title: "Ongoing support",
+              description: "Direct father-and-son support whenever you need site updates, edits, or additions down the track.",
+              tags: [
+                "Father & son team",
+                "Direct contact",
+                "Fast updates"
+              ],
+              icon: "nib"
             }
           ]}
         />
@@ -125,60 +125,60 @@ export default function HomePage() {
 
       <div id="work" data-webild-section="ProjectsCurvedReel" data-webild-section-id="ProjectsCurvedReel-1" data-section="gallery" data-scene>
         <ProjectsCurvedReel
-          label="Selected work"
-          linkText="View project"
+          label="Example styles"
+          linkText="Explore style"
           items={[
             {
-              name: "Vauclair",
-              category: "Watchmaker",
+              name: "Watchmaker Style",
+              category: "Example style: Luxury Detail",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/watch-maison.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/watch-maison.mp4",
               href: "#"
             },
             {
-              name: "Showroom 911",
-              category: "Car dealer",
+              name: "Garage & Auto Style",
+              category: "Example style: Automotive & Garage",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/car-showroom.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/car-showroom.mp4",
               href: "#"
             },
             {
-              name: "Weeby",
-              category: "Prebiotic soda",
+              name: "Cafe & Drinks Style",
+              category: "Example style: Cafe & Beverage",
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/prebiotic-soda.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/prebiotic-soda.mp4",
               href: "#"
             },
             {
-              name: "Funkel",
-              category: "Craft soda",
+              name: "Craft Store Style",
+              category: "Example style: Local Retail",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/craft-soda.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4",
               href: "#"
             },
             {
-              name: "Solenne",
-              category: "Seaside hotel",
+              name: "Salon & Hotel Style",
+              category: "Example style: Salon & Hospitality",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4",
               href: "#"
             },
             {
-              name: "Keel",
-              category: "SaaS",
+              name: "Tradie & Service Style",
+              category: "Example style: Trade & Services",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4",
               href: "#"
             },
             {
-              name: "Stack Shack",
-              category: "Burger joint",
+              name: "Restaurant Style",
+              category: "Example style: Cafe & Dining",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4",
@@ -190,64 +190,26 @@ export default function HomePage() {
 
       <div id="testimonials" data-webild-section="TestimonialDragCarousel" data-webild-section-id="TestimonialDragCarousel-1" data-section="testimonial">
         <TestimonialDragCarousel
-          label="Kind words"
-          title="Clients, in their words"
-          description="Founders and teams on what changed once their new site went live."
+          label="Our promises"
+          title="What we promise"
+          description="Three simple commitments from our father-and-son studio to every local business."
           items={[
             {
-              quote: "Undertow understood that a watch is sold on detail. The site carries the same precision, and enquiries from new markets have nearly tripled.",
-              name: "Julien Moreau",
-              role: "Founder & CEO, Vauclair",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-smiling-man-with-beard-1600.webp",
-              link: {
-                text: "Read the case study",
-                href: "#work"
-              }
+              title: "Handed over ready to go",
+              quote: "We handle the complete setup — design, development, domain, SSL, and hosting. Your site goes live without any technical hassle for you."
             },
             {
-              quote: "Our website finally feels like arriving at the villa. Direct bookings now outpace the agencies for the first time in our history.",
-              name: "Elena Rossi",
-              role: "Owner, Villa Solenne",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-woman-with-curly-hair-1600.webp",
-              link: {
-                text: "Read the case study",
-                href: "#work"
-              }
+              title: "14 years of engineering craft",
+              quote: "Dad brings 14 years of software engineering experience to your project, ensuring fast loading, clean code, and rock-solid reliability."
             },
             {
-              quote: "They shipped a complex product site on schedule, with a level of craft our team still points to. Trial signups rose 34% in the first month.",
-              name: "Sophie Lang",
-              role: "Chief Operating Officer, Keel",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/businesswoman-happy-be-back-work-1600.webp",
-              link: {
-                text: "Read the case study",
-                href: "#work"
-              }
-            },
-            {
-              quote: "Buyers used to browse us on their phone and then drive to a bigger dealer. Now they book a viewing from the car page. Showroom visits are up 41% since launch.",
-              name: "Marcus Hale",
-              role: "Managing Director, Showroom 911",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/side-view-smiley-man-working-desk-1600.webp",
-              link: {
-                text: "Read the case study",
-                href: "#work"
-              }
-            },
-            {
-              quote: "We came for a menu site and left with a brand. Online orders doubled in six weeks, and people tag the burgers with our new name on the wrapper.",
-              name: "Ava Brennan",
-              role: "Co-founder, Stack Shack",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/front-view-business-woman-suit-1600.webp",
-              link: {
-                text: "Read the case study",
-                href: "#work"
-              }
+              title: "Direct father & son support",
+              quote: "You talk directly with the two of us building your website. No middle managers or call centres — just honest, reliable service."
             }
           ]}
           cta={{
-            title: "Be our next story.",
-            text: "Tell us what you are building.",
+            title: "Ready for your new website?",
+            text: "Tell us about your business and let's get started.",
             button: "Start a project",
             href: "#contact"
           }}
@@ -259,11 +221,12 @@ export default function HomePage() {
         <ContactSpotlightRoom
           label="Contact"
           title="Contact us"
-          description="Tell us about the site you want people to fall into. We reply within one working day."
-          email="hello@undertow.studio"
+          description="We're a father-and-son web studio in Melbourne. Call or email us today to get your business online."
+          email="hello@oorloffandson.com.au"
+          phone="0400 000 000"
           cta={{
             text: "Start a project",
-            href: "mailto:hello@undertow.studio"
+            href: "mailto:hello@oorloffandson.com.au"
           }}
           roomSrc="https://storage.googleapis.com/webild/default/templates/web-design-studio/contact/studio.webp"
           roomAlt="A dark concrete studio, an iMac on a lit steel desk in the middle of the room"
