@@ -9,7 +9,7 @@ export default function HomePage() {
     <>
       <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
         <HeroScreenWell
-          brand="Undertow Studio"
+          brand="Oorloff & Son"
           screens={[
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/watch-maison.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/car-showroom.mp4",
@@ -28,8 +28,8 @@ export default function HomePage() {
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/ecommerce-dark.mp4"
           ]}
           intro={{
-            title: "Undertow",
-            description: "A web design studio. We build websites people fall into."
+            title: "Oorloff & Son",
+            description: "A father-and-son web studio in Melbourne. We build websites for local businesses."
           }}
           chapters={[
             {
