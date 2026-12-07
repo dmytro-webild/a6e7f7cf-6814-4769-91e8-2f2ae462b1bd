@@ -226,7 +226,7 @@ export default function HomePage() {
           phone="0434 193 043"
           cta={{
             text: "Start a project",
-            href: "mailto:hello@oorloffandson.com.au"
+            href: "mailto:tarikoorloff1@gmail.com"
           }}
           roomSrc="https://storage.googleapis.com/webild/default/templates/web-design-studio/contact/studio.webp"
           roomAlt="A dark concrete studio, an iMac on a lit steel desk in the middle of the room"
