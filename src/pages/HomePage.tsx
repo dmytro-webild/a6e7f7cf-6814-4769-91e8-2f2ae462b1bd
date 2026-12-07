@@ -222,8 +222,8 @@ export default function HomePage() {
           label="Contact"
           title="Contact us"
           description="We're a father-and-son web studio in Melbourne. Call or email us today to get your business online."
-          email="hello@oorloffandson.com.au"
-          phone="0400 000 000"
+          email="tarikoorloff1@gmail.com"
+          phone="0434 193 043"
           cta={{
             text: "Start a project",
             href: "mailto:hello@oorloffandson.com.au"
