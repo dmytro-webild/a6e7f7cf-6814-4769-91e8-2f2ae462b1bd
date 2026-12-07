@@ -10,10 +10,56 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
         <HeroScreenWell
           brand="Oorloff & Son"
+          screens={[
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/watch-maison.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/car-showroom.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/racing-driver.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/prebiotic-soda.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/craft-soda.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/saas-product.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/burger-restaurant.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/seaside-hotel.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/joes-coffee.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/le-cercle.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/essentia-safari.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/bakery.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/rev-productions.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/kinimatic.mp4",
+            "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/ecommerce-dark.mp4"
+          ]}
           intro={{
             title: "Oorloff & Son",
             description: "A father-and-son web studio in Melbourne (Dad has 14 years as a software engineer) building websites for local businesses like cafes, garages, tradies and salons, handed over ready to go."
           }}
+          chapters={[
+            {
+              index: "01",
+              title: "Example styles we can build for you.",
+              description: "Explore website styles designed for local Melbourne businesses like cafes, garages, tradies, and salons.",
+              from: 0.14,
+              to: 0.32,
+              align: "left"
+            },
+            {
+              index: "02",
+              title: "Scroll faster. The styles keep moving.",
+              description: "Dive in to see layouts, typography, and motion tailored to your industry.",
+              from: 0.36,
+              to: 0.54,
+              align: "right"
+            },
+            {
+              index: "03",
+              title: "At the bottom, there's room for your business.",
+              description: "Handed over ready to go.",
+              from: 0.58,
+              to: 0.72,
+              align: "left"
+            }
+          ]}
+          length={7}
+          scrollHint="Scroll to dive"
+          interactionHint="Hover to scatter · Drag to spin"
         />
       </div>
 
