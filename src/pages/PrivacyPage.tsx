@@ -1,0 +1,109 @@
+import AppearOnScroll from "@/components/animation/AppearOnScroll";
+import { Link } from "react-router-dom";
+
+export default function PrivacyPage() {
+  return (
+    <div className="min-h-svh bg-black text-white py-24 md:py-36 px-6 md:px-12">
+      <div className="mx-auto max-w-4xl">
+        <AppearOnScroll variant="slide-up">
+          <Link
+            to="/"
+            className="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-2.5 text-xs font-mono uppercase tracking-wider text-white/80 hover:bg-white/10 hover:text-white transition-colors mb-10"
+          >
+            ← Back to Home
+          </Link>
+          <p className="text-xs uppercase tracking-[0.25em] text-white/50 mb-3">Legal</p>
+          <h1 className="font-(family-name:--font-heading) text-platinum text-[clamp(2.75rem,6vw,5.5rem)] leading-[0.95] tracking-tight mb-3">
+            Privacy Policy
+          </h1>
+          <p className="text-xs md:text-sm font-mono tracking-[0.15em] text-white/40 uppercase mb-12">
+            Last updated: 8 December 2026
+          </p>
+        </AppearOnScroll>
+
+        <AppearOnScroll variant="fade" delay={0.1}>
+          <div className="space-y-6 text-sm md:text-base leading-relaxed text-white/90">
+            <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm">
+              <p className="text-base md:text-lg text-white font-normal leading-relaxed">
+                Oorloff &amp; Son (Tarik Oorloff, ABN 25 113 407 718) respects your privacy. This policy explains what personal information we collect and how we use it.
+              </p>
+            </div>
+
+            <div className="space-y-4">
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  What we collect
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  Your name, business name, phone, email and business address; information you give us to build your website, such as services, photos and logos; messages you send us; and basic website usage data (pages visited, device type) collected by our website platform. We may also use publicly listed business contact details, for example from Google Maps, to contact businesses about our services.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  How we use it
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  To contact you about our services, prepare quotes and previews, build and look after your website, send invoices and improve our services. We do not sell your personal information.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  Who we share it with
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  Only as needed to do the work, with service providers we use to run the business (website platform, domain registrar, email, payment and accounting tools), contractors who help with sales and support and must keep it confidential, and anyone we are required to share it with by law. Some providers may store data outside Australia.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  Marketing
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  Tell us if you don't want to hear from us and we will stop. Every marketing email includes a way to unsubscribe.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  Keeping it safe
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  We take reasonable steps to protect your information and delete it when we no longer need it.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  Access and corrections
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  Contact us to see or correct the information we hold about you.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  Complaints
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  Email{" "}
+                  <a href="mailto:tarikoorloff1@gmail.com" className="text-white font-medium underline underline-offset-4 hover:text-white/80 transition-colors">
+                    tarikoorloff1@gmail.com
+                  </a>
+                  . If you're not satisfied with our response, contact the Office of the Australian Information Commissioner at{" "}
+                  <a href="https://www.oaic.gov.au" target="_blank" rel="noopener noreferrer" className="text-white font-medium underline underline-offset-4 hover:text-white/80 transition-colors">
+                    oaic.gov.au
+                  </a>
+                  .
+                </p>
+              </section>
+            </div>
+          </div>
+        </AppearOnScroll>
+      </div>
+    </div>
+  );
+}
