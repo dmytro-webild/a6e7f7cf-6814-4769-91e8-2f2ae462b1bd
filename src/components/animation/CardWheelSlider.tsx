@@ -11,6 +11,7 @@ import { twMerge } from "tailwind-merge";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import Media from "@/components/kit/Media";
 import { usePreloadImages } from "@/components/kit/kitMotion";
+import { useFullBleed } from "@/components/kit/useFullBleed";
 
 gsap.registerPlugin(Draggable, InertiaPlugin, CustomEase, ScrollTrigger);
 
@@ -19,7 +20,12 @@ const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 const EASE = CustomEase.create("arc-carousel", "0.25, 0.1, 0, 1");
 const DURATION = 1;
 
-type CardWheelSliderItem = { title: string; description?: string } & ({ imageSrc: string; videoSrc?: never } | { videoSrc: string; imageSrc?: never });
+export type CardWheelSliderItem = {
+  title: string;
+  description?: string;
+  imageSrc: string;
+  videoSrc?: string;
+};
 
 type CardWheelControls = { prev: () => void; next: () => void; goTo: (index: number) => void; active: number; count: number };
 
@@ -41,17 +47,34 @@ interface CardWheelSliderProps {
 }
 
 const DEFAULT_ITEMS: CardWheelSliderItem[] = [
-  { title: "Design that ships", description: "Built for the long run.", imageSrc: "https://images.pexels.com/photos/39219673/pexels-photo-39219673.jpeg?auto=compress&cs=tinysrgb&w=1200&_wi=1" },
-  { title: "Clear systems", description: "Every detail has a reason.", imageSrc: "https://images.pexels.com/photos/8436617/pexels-photo-8436617.jpeg?auto=compress&cs=tinysrgb&w=1200&_wi=1" },
-  { title: "Fast delivery", description: "From brief to launch.", imageSrc: "https://images.pexels.com/photos/10499488/pexels-photo-10499488.jpeg?auto=compress&cs=tinysrgb&w=1200&_wi=2" },
-  { title: "Honest craft", description: "Made by hand, checked twice.", imageSrc: "https://images.pexels.com/photos/20768597/pexels-photo-20768597.jpeg?auto=compress&cs=tinysrgb&w=1200&_wi=1" },
+  { title: "Design that ships", description: "Built for the long run.", imageSrc: "https://images.pexels.com/photos/39219673/pexels-photo-39219673.jpeg?auto=compress&cs=tinysrgb&w=1200" },
+  { title: "Clear systems", description: "Every detail has a reason.", imageSrc: "https://images.pexels.com/photos/8436617/pexels-photo-8436617.jpeg?auto=compress&cs=tinysrgb&w=1200" },
+  { title: "Fast delivery", description: "From brief to launch.", imageSrc: "https://images.pexels.com/photos/10499488/pexels-photo-10499488.jpeg?auto=compress&cs=tinysrgb&w=1200" },
+  { title: "Honest craft", description: "Made by hand, checked twice.", imageSrc: "https://images.pexels.com/photos/20768597/pexels-photo-20768597.jpeg?auto=compress&cs=tinysrgb&w=1200" },
 ];
 
 const mod = (value: number, total: number) => ((value % total) + total) % total;
 
 const nearestDelta = (index: number, real: number, total: number) => index - (real - Math.round((real - index) / total) * total);
 
-const CardWheelSlider = ({ items = DEFAULT_ITEMS, className = "", renderItem, renderControls, introStagger = 0.08, introStart = "top 80%", controlsDelay = 0.9, carouselLabel = "Carousel", slidesLabel = "Slides", previousLabel = "Previous slide", nextLabel = "Next slide", showDescription = true, centerText = false, maskControls = false }: CardWheelSliderProps) => {
+const CardWheelSlider = ({
+  items = DEFAULT_ITEMS,
+  className = "",
+  renderItem,
+  renderControls,
+  introStagger = 0.08,
+  introStart = "top 80%",
+  controlsDelay = 0.9,
+  carouselLabel = "Carousel",
+  slidesLabel = "Slides",
+  previousLabel = "Previous slide",
+  nextLabel = "Next slide",
+  showDescription = true,
+  centerText = false,
+  maskControls = false,
+}: CardWheelSliderProps) => {
+  const bleedRef = useRef<HTMLDivElement>(null);
+  useFullBleed(bleedRef);
   const containerRef = useRef<HTMLDivElement>(null);
   usePreloadImages(containerRef, "150%");
   const trackRef = useRef<HTMLDivElement>(null);
@@ -215,44 +238,46 @@ const CardWheelSlider = ({ items = DEFAULT_ITEMS, className = "", renderItem, re
   }, [layout, total, count, introStagger, introStart, controlsDelay]);
 
   const controlsNode = (
-      <div ref={controlsRef} className="relative flex items-center justify-center gap-4">
-        {/* eslint-disable-next-line react-hooks/refs */}
-        {renderControls ? renderControls({ prev: () => go("prev"), next: () => go("next"), goTo: (index) => go(index), active, count }) : (
+    <div ref={controlsRef} className="relative flex items-center justify-center gap-4 mt-2">
+      {renderControls
+        ? // eslint-disable-next-line react-hooks/refs
+          renderControls({ prev: () => go("prev"), next: () => go("next"), goTo: (index) => go(index), active, count })
+        : (
         <>
-        <button
-          type="button"
-          aria-label={previousLabel}
-          onClick={() => goRef.current("prev")}
-          className="flex items-center justify-center size-9 min-h-0 p-0 cursor-pointer rounded btn-primary bg-primary text-primary-foreground"
-        >
-          <ArrowLeft className="size-4 text-primary-foreground" strokeWidth={1.5} />
-        </button>
-        <div className="flex items-center gap-2 h-9 px-3 card rounded">
-          {items.map((_, index) => (
-            <button
-              key={index}
-              type="button"
-              aria-label={`Go to slide ${index + 1}`}
-              aria-current={index === active}
-              onClick={() => goRef.current(index)}
-              className={cn(
-                "size-2 cursor-pointer rounded-full transition-colors duration-100",
-                index === active ? "bg-foreground" : "bg-foreground/10"
-              )}
-            />
-          ))}
-        </div>
-        <button
-          type="button"
-          aria-label={nextLabel}
-          onClick={() => goRef.current("next")}
-          className="flex items-center justify-center size-9 min-h-0 p-0 cursor-pointer rounded btn-primary bg-primary text-primary-foreground"
-        >
-          <ArrowRight className="size-4 text-primary-foreground" strokeWidth={1.5} />
-        </button>
+          <button
+            type="button"
+            aria-label={previousLabel}
+            onClick={() => go("prev")}
+            className="flex items-center justify-center size-11 min-h-0 p-0 cursor-pointer rounded-full border border-white/15 bg-white/5 text-white hover:bg-white/15 transition-colors"
+          >
+            <ArrowLeft className="size-4 text-white" strokeWidth={1.5} />
+          </button>
+          <div className="flex items-center gap-2 h-11 px-4 rounded-full border border-white/15 bg-white/5 backdrop-blur-sm">
+            {items.map((_, index) => (
+              <button
+                key={index}
+                type="button"
+                aria-label={`Go to slide ${index + 1}`}
+                aria-current={index === active}
+                onClick={() => go(index)}
+                className={cn(
+                  "size-2 cursor-pointer rounded-full transition-all duration-200",
+                  index === active ? "bg-white w-5" : "bg-white/20 hover:bg-white/40"
+                )}
+              />
+            ))}
+          </div>
+          <button
+            type="button"
+            aria-label={nextLabel}
+            onClick={() => go("next")}
+            className="flex items-center justify-center size-11 min-h-0 p-0 cursor-pointer rounded-full border border-white/15 bg-white/5 text-white hover:bg-white/15 transition-colors"
+          >
+            <ArrowRight className="size-4 text-white" strokeWidth={1.5} />
+          </button>
         </>
-        )}
-      </div>
+      )}
+    </div>
   );
 
   const wheel = (
@@ -261,7 +286,11 @@ const CardWheelSlider = ({ items = DEFAULT_ITEMS, className = "", renderItem, re
       role="region"
       aria-roledescription="carousel"
       aria-label={carouselLabel}
-      className={cn("relative flex w-full flex-col items-center gap-8 overflow-hidden pt-8 pb-8 md:pt-36 md:pb-36 antialiased [mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent)] md:[mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent),linear-gradient(to_bottom,black_85%,transparent)] [mask-composite:intersect]", isDragging ? "cursor-grabbing" : "cursor-grab", className)}
+      className={cn(
+        "relative flex w-full flex-col items-center gap-6 overflow-hidden py-6 md:py-24 antialiased [mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent)] md:[mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent),linear-gradient(to_bottom,black_85%,transparent)] [mask-composite:intersect]",
+        isDragging ? "cursor-grabbing" : "cursor-grab",
+        className
+      )}
     >
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <div ref={proxyRef} className="pointer-events-auto absolute rounded-full opacity-0" />
@@ -275,20 +304,22 @@ const CardWheelSlider = ({ items = DEFAULT_ITEMS, className = "", renderItem, re
               aria-hidden={index >= count}
               className={cn("flex-none origin-[50%_475%] md:origin-[50%_375%] will-change-transform", index === 0 ? "relative" : "absolute")}
             >
-              {renderItem ? renderItem(index % count) : (
-              <div className="flex w-60 md:w-80 flex-col gap-3 xl:gap-3.5 2xl:gap-4 p-3 xl:p-3.5 2xl:p-4 card rounded">
-                <div className="relative aspect-square w-full overflow-hidden rounded">
-                  {item.videoSrc ? (
-                    <video src={item.videoSrc} className="absolute inset-0 h-full w-full object-cover" autoPlay loop muted playsInline />
-                  ) : (
-                    <Media src={item.imageSrc} alt="" draggable={false} className="absolute inset-0 h-full w-full object-cover" />
-                  )}
+              {renderItem ? (
+                renderItem(index % count)
+              ) : (
+                <div className="flex w-64 md:w-80 flex-col gap-3 p-4 rounded-[1.5rem] bg-white/[0.025] border border-white/10 shadow-[inset_0_0_0_1px_rgba(255,255,255,0.075),inset_0_0_5vw_rgba(255,255,255,0.05)] bg-[radial-gradient(140%_107%_at_50%_10%,transparent_40%,rgba(255,255,255,0.05)_75%,rgba(255,255,255,0.1)_100%)] transition-colors duration-500 hover:bg-white/[0.05]">
+                  <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl bg-black/40">
+                    {item.videoSrc ? (
+                      <video src={item.videoSrc} className="absolute inset-0 h-full w-full object-cover" autoPlay loop muted playsInline />
+                    ) : (
+                      <Media src={item.imageSrc} alt={item.title} draggable={false} className="absolute inset-0 h-full w-full object-cover" />
+                    )}
+                  </div>
+                  <div className={cn("flex flex-col gap-1 px-1 py-1", centerText && "items-center text-center")}>
+                    <h3 className="font-(family-name:--font-heading) text-xl md:text-2xl text-white font-medium leading-tight">{item.title}</h3>
+                    {showDescription && item.description && <p className="text-xs md:text-sm text-white/60 leading-snug">{item.description}</p>}
+                  </div>
                 </div>
-                <div className={cn("flex flex-col gap-1 px-3 py-1 xl:px-3.5 xl:py-1.5 2xl:px-4 2xl:py-2", centerText && "items-center text-center")}>
-                  <h3 className="text-xl md:text-2xl 2xl:text-3xl font-semibold leading-tight">{item.title}</h3>
-                  {showDescription && item.description && <p className="text-sm md:text-base 2xl:text-lg leading-snug text-balance">{item.description}</p>}
-                </div>
-              </div>
               )}
             </div>
           );
@@ -298,10 +329,16 @@ const CardWheelSlider = ({ items = DEFAULT_ITEMS, className = "", renderItem, re
     </div>
   );
 
-  return maskControls ? wheel : (
-    <div className="relative flex w-full flex-col items-center">
-      {wheel}
-      {controlsNode}
+  return (
+    <div ref={bleedRef} className="relative mx-[calc(50%-50vw+var(--sbw,0px)/2)] w-[calc(100vw-var(--sbw,0px))] max-w-none">
+      {maskControls ? (
+        wheel
+      ) : (
+        <div className="relative flex w-full flex-col items-center">
+          {wheel}
+          {controlsNode}
+        </div>
+      )}
     </div>
   );
 };
