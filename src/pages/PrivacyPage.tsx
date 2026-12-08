@@ -25,7 +25,7 @@ export default function PrivacyPage() {
           <div className="space-y-6 text-sm md:text-base leading-relaxed text-white/90">
             <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm">
               <p className="text-base md:text-lg text-white font-normal leading-relaxed">
-                Oorloff &amp; Son (Tarik Oorloff, ABN 25 113 407 718) respects your privacy. This policy explains what personal information we collect and how we use it.
+                Oorloff &amp; Sons (Tarik Oorloff, ABN 25 113 407 718) respects your privacy. This policy explains what personal information we collect and how we use it.
               </p>
             </div>
 
@@ -90,8 +90,8 @@ export default function PrivacyPage() {
                 </h2>
                 <p className="text-white/60 text-xs md:text-sm leading-relaxed">
                   Email{" "}
-                  <a href="mailto:tarikoorloff1@gmail.com" className="text-white font-medium underline underline-offset-4 hover:text-white/80 transition-colors">
-                    tarikoorloff1@gmail.com
+                  <a href="mailto:tarik@oorloffandsons.com" className="text-white font-medium underline underline-offset-4 hover:text-white/80 transition-colors">
+                    tarik@oorloffandsons.com
                   </a>
                   . If you're not satisfied with our response, contact the Office of the Australian Information Commissioner at{" "}
                   <a href="https://www.oaic.gov.au" target="_blank" rel="noopener noreferrer" className="text-white font-medium underline underline-offset-4 hover:text-white/80 transition-colors">

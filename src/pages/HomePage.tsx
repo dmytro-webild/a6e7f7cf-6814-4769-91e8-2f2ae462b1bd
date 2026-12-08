@@ -10,7 +10,7 @@ export default function HomePage() {
     <>
       <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
         <HeroScreenWell
-          brand="Oorloff & Son"
+          brand="Oorloff & Sons"
           screens={[
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/watch-maison.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/car-showroom.mp4",
@@ -29,7 +29,7 @@ export default function HomePage() {
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/ecommerce-dark.mp4"
           ]}
           intro={{
-            title: "Oorloff & Son",
+            title: "Oorloff & Sons",
             description: "A father-and-son web studio (Dad has 14 years as a software engineer) building websites for local businesses like cafes, garages, tradies and salons, handed over ready to go."
           }}
           chapters={[
@@ -227,11 +227,11 @@ export default function HomePage() {
           label="Contact"
           title="Contact us"
           description="We're a father-and-son web studio working with local businesses across Australia. Call or email us today to get your business online."
-          email="tarikoorloff1@gmail.com"
+          email="tarik@oorloffandsons.com"
           phone="0434 193 043"
           cta={{
             text: "Start a project",
-            href: "mailto:tarikoorloff1@gmail.com"
+            href: "mailto:tarik@oorloffandsons.com"
           }}
           roomSrc="https://storage.googleapis.com/webild/default/templates/web-design-studio/contact/studio.webp"
           roomAlt="A dark concrete studio, an iMac on a lit steel desk in the middle of the room"

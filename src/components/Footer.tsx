@@ -7,10 +7,10 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 border-b border-white/10 pb-10">
           <div>
             <h3 className="font-(family-name:--font-heading) text-3xl md:text-5xl text-platinum font-normal tracking-tight">
-              Oorloff &amp; Son
+              Oorloff &amp; Sons
             </h3>
             <p className="text-xs md:text-sm text-white/60 mt-2">
-              Tarik Oorloff trading as Oorloff &amp; Son · ABN 25 113 407 718
+              Tarik Oorloff trading as Oorloff &amp; Sons · ABN 25 113 407 718
             </p>
             <p className="text-xs md:text-sm text-white/60 mt-1">
               Serving local businesses across Australia
@@ -18,10 +18,10 @@ export default function Footer() {
           </div>
           <div className="flex flex-col items-start md:items-end gap-1.5 font-mono">
             <a
-              href="mailto:tarikoorloff1@gmail.com"
+              href="mailto:tarik@oorloffandsons.com"
               className="text-xs md:text-sm text-white hover:text-white/80 transition-colors"
             >
-              tarikoorloff1@gmail.com
+              tarik@oorloffandsons.com
             </a>
             <a
               href="tel:0434193043"
@@ -44,7 +44,7 @@ export default function Footer() {
               Privacy Policy
             </Link>
           </nav>
-          <p className="font-mono text-xs text-white/40">© 2026 Oorloff &amp; Son. All rights reserved.</p>
+          <p className="font-mono text-xs text-white/40">© 2026 Oorloff &amp; Sons. All rights reserved.</p>
         </div>
       </div>
     </footer>
