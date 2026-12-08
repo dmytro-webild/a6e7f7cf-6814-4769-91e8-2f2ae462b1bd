@@ -25,7 +25,7 @@ export default function TermsPage() {
           <div className="space-y-6 text-sm md:text-base leading-relaxed text-white/90">
             <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm">
               <p className="text-base md:text-lg text-white font-normal leading-relaxed">
-                These terms apply when you use this website or engage Oorloff &amp; Son to build or look after a website. Oorloff &amp; Son is operated by Tarik Oorloff, ABN 25 113 407 718 (&quot;we&quot;, &quot;us&quot;). By accepting a quote or paying an invoice, you agree to these terms.
+                These terms apply when you use this website or engage Oorloff &amp; Sons to build or look after a website. Oorloff &amp; Sons is operated by Tarik Oorloff, ABN 25 113 407 718 (&quot;we&quot;, &quot;us&quot;). By accepting a quote or paying an invoice, you agree to these terms.
               </p>
             </div>
 
@@ -144,10 +144,10 @@ export default function TermsPage() {
                 </h2>
                 <p className="text-white/60 text-xs md:text-sm leading-relaxed">
                   <a
-                    href="mailto:tarikoorloff1@gmail.com"
+                    href="mailto:tarik@oorloffandsons.com"
                     className="text-white font-medium underline underline-offset-4 hover:text-white/80 transition-colors"
                   >
-                    tarikoorloff1@gmail.com
+                    tarik@oorloffandsons.com
                   </a>{" "}
                   ·{" "}
                   <a
