@@ -29,13 +29,13 @@ export default function HomePage() {
           ]}
           intro={{
             title: "Oorloff & Son",
-            description: "A father-and-son web studio in Melbourne (Dad has 14 years as a software engineer) building websites for local businesses like cafes, garages, tradies and salons, handed over ready to go."
+            description: "A father-and-son web studio (Dad has 14 years as a software engineer) building websites for local businesses like cafes, garages, tradies and salons, handed over ready to go."
           }}
           chapters={[
             {
               index: "01",
               title: "Example styles we can build for you.",
-              description: "Explore website styles designed for local Melbourne businesses like cafes, garages, tradies, and salons.",
+              description: "Explore website styles designed for local businesses like cafes, garages, tradies, and salons.",
               from: 0.14,
               to: 0.32,
               align: "left"
@@ -101,7 +101,7 @@ export default function HomePage() {
             },
             {
               title: "Local SEO",
-              description: "Optimised to make sure local Melbourne customers find your business on Google Search and Maps.",
+              description: "Optimised so local customers find your business on Google Search and Maps.",
               tags: [
                 "Google ranking",
                 "Local search",
@@ -221,7 +221,7 @@ export default function HomePage() {
         <ContactSpotlightRoom
           label="Contact"
           title="Contact us"
-          description="We're a father-and-son web studio in Melbourne. Call or email us today to get your business online."
+          description="We're a father-and-son web studio working with local businesses across Australia. Call or email us today to get your business online."
           email="tarikoorloff1@gmail.com"
           phone="0434 193 043"
           cta={{
