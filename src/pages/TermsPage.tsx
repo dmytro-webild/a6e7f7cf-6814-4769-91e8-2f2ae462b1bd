@@ -25,48 +25,137 @@ export default function TermsPage() {
           <div className="space-y-6 text-sm md:text-base leading-relaxed text-white/90">
             <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm">
               <p className="text-base md:text-lg text-white font-normal leading-relaxed">
-                Welcome to Oorloff &amp; Son (Tarik Oorloff trading as Oorloff &amp; Son, ABN 25 113 407 718). By accessing our website or engaging our services, you agree to these Terms &amp; Conditions.
+                These terms apply when you use this website or engage Oorloff &amp; Son to build or look after a website. Oorloff &amp; Son is operated by Tarik Oorloff, ABN 25 113 407 718 (&quot;we&quot;, &quot;us&quot;). By accepting a quote or paying an invoice, you agree to these terms.
               </p>
             </div>
 
             <div className="space-y-4">
               <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
                 <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
-                  Services Offered
+                  1. Quotes
                 </h2>
                 <p className="text-white/60 text-xs md:text-sm leading-relaxed">
-                  We provide custom website design, development, domain registration, SSL security, hosting setup, local SEO optimization, and ongoing support services tailored for local businesses across Australia.
+                  Quotes are valid for 30 days and cover only the work listed. Extra work is quoted before we start it.
                 </p>
               </section>
 
               <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
                 <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
-                  Client Responsibilities
+                  2. Free previews
                 </h2>
                 <p className="text-white/60 text-xs md:text-sm leading-relaxed">
-                  Clients are responsible for providing accurate business information, text content, logos, and photos required for site implementation in a timely manner.
+                  We may build a free preview of your website. You&apos;re under no obligation to buy it, and if you don&apos;t go ahead we won&apos;t publish it.
                 </p>
               </section>
 
               <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
                 <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
-                  Intellectual Property
+                  3. Payment
                 </h2>
                 <p className="text-white/60 text-xs md:text-sm leading-relaxed">
-                  Upon final payment, full rights and ownership of the completed website content and assets are transferred to the client.
+                  Website builds are paid in full before the site goes live. Invoices are due within 7 days. Monthly hosting and care plan fees are charged in advance. If a payment is more than 14 days overdue, we may pause hosting or work until it is paid.
                 </p>
               </section>
 
               <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
                 <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
-                  Contact &amp; Inquiries
+                  4. Your content
                 </h2>
                 <p className="text-white/60 text-xs md:text-sm leading-relaxed">
-                  For any questions regarding these terms, please contact Tarik Oorloff directly at{" "}
-                  <a href="mailto:tarikoorloff1@gmail.com" className="text-white font-medium underline underline-offset-4 hover:text-white/80 transition-colors">
+                  You are responsible for the text, photos and logos you give us and confirm you have the right to use them. Stock images we supply are used under the provider&apos;s licence.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  5. Changes
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  Each build includes 2 rounds of changes before launch. Further changes are quoted first.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  6. Ownership
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  Once you have paid in full, the content of your website is yours. Where possible your domain is registered in your name, and if you end your care plan we will help you transfer it.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  7. Hosting and care plans
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  Care plans run month to month and can be cancelled with 30 days&apos; written notice. We aim to keep your site online but can&apos;t guarantee uninterrupted service from third-party hosting providers.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  8. Third-party services
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  Your site may rely on services run by others (website platform, domain registrar, email provider, Google Business Profile). Their terms apply, and we are not responsible for their outages or changes.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  9. Our liability
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  Nothing in these terms excludes your rights under the Australian Consumer Law. Otherwise, to the extent the law allows, our total liability for any claim is limited to the amount you paid us for that work, and we are not liable for indirect losses such as lost profits.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  10. Cancelling a project
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  You can cancel before launch by telling us in writing. You pay only for work already completed.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  11. Portfolio
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  We may show your website in our portfolio unless you ask us not to.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  12. General
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  These terms are governed by the laws of Victoria, Australia. We may update them from time to time; the version on this website applies to new work.
+                </p>
+              </section>
+
+              <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
+                <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
+                  Contact
+                </h2>
+                <p className="text-white/60 text-xs md:text-sm leading-relaxed">
+                  <a
+                    href="mailto:tarikoorloff1@gmail.com"
+                    className="text-white font-medium underline underline-offset-4 hover:text-white/80 transition-colors"
+                  >
                     tarikoorloff1@gmail.com
                   </a>{" "}
-                  or call 0434 193 043.
+                  ·{" "}
+                  <a
+                    href="tel:0434193043"
+                    className="text-white font-medium underline underline-offset-4 hover:text-white/80 transition-colors"
+                  >
+                    0434 193 043
+                  </a>
                 </p>
               </section>
             </div>
