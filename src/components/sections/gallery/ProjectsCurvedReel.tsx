@@ -391,7 +391,19 @@ const ProjectsCurvedReel = ({ label, items, linkText = "View project" }: Project
               {project.year}
             </p>
           </div>
-          <a href={project.href} className="mt-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition-transform duration-300 hover:scale-[1.04]">
+          <a
+            href={project.href}
+            onClick={(e) => {
+              if (project.href?.startsWith("#")) {
+                e.preventDefault();
+                const targetEl = document.querySelector(project.href);
+                if (targetEl) {
+                  targetEl.scrollIntoView({ behavior: "smooth" });
+                }
+              }
+            }}
+            className="mt-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition-transform duration-300 hover:scale-[1.04]"
+          >
             {linkText}
           </a>
         </div>
