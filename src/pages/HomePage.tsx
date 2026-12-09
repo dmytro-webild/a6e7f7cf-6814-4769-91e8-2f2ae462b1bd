@@ -86,7 +86,7 @@ export default function HomePage() {
               tags: [
                 "Clean code",
                 "Fast loading",
-                "14 yrs exp"
+                "Built to last"
               ],
               icon: "code"
             },
