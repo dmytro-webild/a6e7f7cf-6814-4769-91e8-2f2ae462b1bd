@@ -204,7 +204,7 @@ export default function HomePage() {
               quote: "We handle the complete setup — design, development, domain, SSL, and hosting. Your site goes live without any technical hassle for you."
             },
             {
-              title: "14 years of engineering craft",
+              title: "Built properly",
               quote: "Dad brings 14 years of software engineering experience to your project, ensuring fast loading, clean code, and rock-solid reliability."
             },
             {
