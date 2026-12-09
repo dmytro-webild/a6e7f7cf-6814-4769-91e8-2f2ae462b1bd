@@ -205,7 +205,7 @@ export default function HomePage() {
             },
             {
               title: "Built properly",
-              quote: "Dad brings 14 years of software engineering experience to your project, ensuring fast loading, clean code, and rock-solid reliability."
+              quote: "Every site is designed and built by Tarik with fast loading, clean code and rock-solid reliability, so it keeps working long after launch."
             },
             {
               title: "Direct father & son support",
