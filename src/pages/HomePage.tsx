@@ -82,7 +82,7 @@ export default function HomePage() {
             },
             {
               title: "Development",
-              description: "Fast, reliable builds backed by 14 years of software engineering experience. Clean code built to last.",
+              description: "Fast, reliable builds with clean code, made to load quickly and last.",
               tags: [
                 "Clean code",
                 "Fast loading",
