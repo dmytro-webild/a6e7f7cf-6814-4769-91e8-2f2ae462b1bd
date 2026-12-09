@@ -30,7 +30,7 @@ export default function HomePage() {
           ]}
           intro={{
             title: "Oorloff & Sons",
-            description: "A father-and-son web studio (Dad has 14 years as a software engineer) building websites for local businesses like cafes, garages, tradies and salons, handed over ready to go."
+            description: "A family-run web studio building websites for local businesses across Australia, from cafes and garages to tradies and salons, handed over ready to go."
           }}
           chapters={[
             {
