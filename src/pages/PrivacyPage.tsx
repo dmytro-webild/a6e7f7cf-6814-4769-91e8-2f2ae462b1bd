@@ -44,7 +44,7 @@ export default function PrivacyPage() {
                   How we use it
                 </h2>
                 <p className="text-white/60 text-xs md:text-sm leading-relaxed">
-                  To contact you about our services, book appointments, prepare quotes and previews, build and look after your website, send invoices and improve our services. We do not sell your personal information. Our team and contractors may call businesses on our call lists. If you don't want to hear from us, tell the caller or email us and we will add you to our do-not-contact list.
+                  To contact you about our services, book appointments, prepare quotes and previews, build and look after your website, send invoices and improve our services. We do not sell your personal information. Our team and contractors may call businesses on our call lists. If you don't want to hear from us, tell the caller or email us and we will add you to our do-not-contact list. Our calls are made during reasonable business hours, and our callers always say who they're calling on behalf of.
                 </p>
               </section>
 
