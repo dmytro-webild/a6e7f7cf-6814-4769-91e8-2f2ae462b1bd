@@ -17,7 +17,7 @@ export default function TermsPage() {
             Terms &amp; Conditions
           </h1>
           <p className="text-xs md:text-sm font-mono tracking-[0.15em] text-white/40 uppercase mb-12">
-            Last updated: 8 December 2026
+            Last updated: 12 December 2026
           </p>
         </AppearOnScroll>
 
