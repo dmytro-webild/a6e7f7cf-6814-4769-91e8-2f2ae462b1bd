@@ -53,7 +53,7 @@ export default function PrivacyPage() {
                   Who we share it with
                 </h2>
                 <p className="text-white/60 text-xs md:text-sm leading-relaxed">
-                  Only as needed to do the work, with service providers we use to run the business (website platform, domain registrar, email, AI tools, payment and accounting tools), contractors who help with sales and support and must keep it confidential, and anyone we are required to share it with by law. Some providers, including AI tool providers, may store or process data outside Australia, such as in the United States. We take reasonable steps to make sure they prote
+                  Only as needed to do the work, with service providers we use to run the business (website platform, domain registrar, email, AI tools, payment and accounting tools), contractors who help with sales and support and must keep it confidential, and anyone we are required to share it with by law. Some providers, including AI tool providers, may store or process data outside Australia, such as in the United States. We take reasonable steps to make sure they protect it.
                 </p>
               </section>
 
