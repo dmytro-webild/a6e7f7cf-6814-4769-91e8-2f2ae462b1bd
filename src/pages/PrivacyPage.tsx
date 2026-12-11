@@ -97,7 +97,7 @@ export default function PrivacyPage() {
                   <a href="https://www.oaic.gov.au" target="_blank" rel="noopener noreferrer" className="text-white font-medium underline underline-offset-4 hover:text-white/80 transition-colors">
                     oaic.gov.au
                   </a>
-                  .
+                  . Our services are for businesses, and we don't knowingly collect information from anyone under 18. We may update this policy from time to time; the latest version is always on this page, with the date it was last updated.
                 </p>
               </section>
             </div>
