@@ -71,7 +71,7 @@ export default function PrivacyPage() {
                   Keeping it safe
                 </h2>
                 <p className="text-white/60 text-xs md:text-sm leading-relaxed">
-                  We store information using reputable, password-protected services and take reasonable steps to protect it from misuse, loss and unauthorised access. We keep it only as long as we need it or the law requires (for example, tax records), then delete or de-identify it.
+                  We store information using reputable, password-protected services and take reasonable steps to protect it from misuse, loss and unauthorised access. We keep it only as long as we need it or the law requires (for example, tax records), then delete or de-identify it. If a data breach is likely to cause you serious harm, we'll tell you and, where required, the Office of the Australian Information Commissioner.
                 </p>
               </section>
 
