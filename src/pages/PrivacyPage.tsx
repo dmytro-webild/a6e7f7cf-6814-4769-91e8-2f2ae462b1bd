@@ -17,7 +17,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="text-xs md:text-sm font-mono tracking-[0.15em] text-white/40 uppercase mb-12">
-            Last updated: 8 December 2026
+            Last updated: 12 December 2026
           </p>
         </AppearOnScroll>
 
@@ -25,7 +25,7 @@ export default function PrivacyPage() {
           <div className="space-y-6 text-sm md:text-base leading-relaxed text-white/90">
             <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm">
               <p className="text-base md:text-lg text-white font-normal leading-relaxed">
-                Oorloff &amp; Sons (Tarik Oorloff, ABN 25 113 407 718) respects your privacy. This policy explains what personal information we collect and how we use it.
+                Oorloff &amp; Sons (Tarik Oorloff, ABN 25 113 407 718) respects your privacy. This policy explains what personal information we collect, how we use it (including how we use AI tools), and how you can access or remove it. We handle personal information in line with the Privacy Act 1988 (Cth) and the Australian Privacy Principles.
               </p>
             </div>
 
