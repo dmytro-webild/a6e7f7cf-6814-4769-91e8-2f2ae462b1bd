@@ -71,7 +71,7 @@ export default function PrivacyPage() {
                   Keeping it safe
                 </h2>
                 <p className="text-white/60 text-xs md:text-sm leading-relaxed">
-                  We take reasonable steps to protect your information and delete it when we no longer need it.
+                  We store information using reputable, password-protected services and take reasonable steps to protect it from misuse, loss and unauthorised access. We keep it only as long as we need it or the law requires (for example, tax records), then delete or de-identify it.
                 </p>
               </section>
 
@@ -80,7 +80,7 @@ export default function PrivacyPage() {
                   Access and corrections
                 </h2>
                 <p className="text-white/60 text-xs md:text-sm leading-relaxed">
-                  Contact us to see or correct the information we hold about you.
+                  Contact us at any time to see or correct the information we hold about you, or to have your details removed from our call lists and records (unless the law requires us to keep them). We will respond within 30 days.
                 </p>
               </section>
 
