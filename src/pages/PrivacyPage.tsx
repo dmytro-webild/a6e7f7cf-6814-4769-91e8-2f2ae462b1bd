@@ -35,7 +35,7 @@ export default function PrivacyPage() {
                   What we collect
                 </h2>
                 <p className="text-white/60 text-xs md:text-sm leading-relaxed">
-                  Your name, business name, phone, email and business address; information you give us to build your website, such as services, photos and logos; messages you send us; and basic website usage data (pages visited, device type) collected by our website platform. We may also use publicly listed business contact details, for example from Google Maps, to contact businesses about our services.
+                  Your name, business name, phone, email and business address; information you give us to build your website, such as services, photos and logos; messages you send us; and basic website usage data (pages visited, device type) collected by our website platform. We may also use publicly listed business contact details, for example from Google Maps, to contact businesses about our services. Our website uses cookies and similar tools to work properly and measure visits; you can block or delete cookies in your browser settings. We collect most information directly from you (by phone, email, our website and meetings) or through contractors who call on our behalf. You can ask a general question without giving your name, but we need your details to quote or build a website. We also keep billing records such as invoices and payments; card payments are handled by our payment provider, and we don't see or store full card numbers.
                 </p>
               </section>
 
