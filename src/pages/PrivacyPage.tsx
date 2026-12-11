@@ -59,10 +59,10 @@ export default function PrivacyPage() {
 
               <section className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:p-8 backdrop-blur-sm space-y-2.5 transition-colors duration-300 hover:border-white/20">
                 <h2 className="font-(family-name:--font-heading) text-2xl md:text-3xl text-white tracking-tight">
-                  Marketing
+                  How we use AI
                 </h2>
                 <p className="text-white/60 text-xs md:text-sm leading-relaxed">
-                  Tell us if you don't want to hear from us and we will stop. Every marketing email includes a way to unsubscribe.
+                  We use AI tools in two ways. Call lists: AI helps us research and organise publicly available business information (such as online business directories and listings) into call lists, so we can find local businesses that don't have a website or may need a new one. These lists only contain publicly available business details, and we don't buy personal data lists. Designing your website: when you become a client, AI helps us sort, tidy and format the information you send us (such as your business description, services, prices and opening hours) so your website is easier and faster to design. We only put into AI tools the information needed for the task, we never enter sensitive information, and where possible we use settings that stop providers training their models on our data. A real person reviews all AI-assisted work, and nothing goes live on your website without your approval.
                 </p>
               </section>
 
