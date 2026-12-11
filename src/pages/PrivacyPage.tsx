@@ -80,7 +80,7 @@ export default function PrivacyPage() {
                   Access and corrections
                 </h2>
                 <p className="text-white/60 text-xs md:text-sm leading-relaxed">
-                  Contact us at any time to see or correct the information we hold about you, or to have your details removed from our call lists and records (unless the law requires us to keep them). We will respond within 30 days.
+                  Contact us at any time to see or correct the information we hold about you, or to have your details removed from our call lists and records (unless the law requires us to keep them). We will respond within 30 days. Our services are for businesses, and we don't knowingly collect information from anyone under 18. We may update this policy from time to time; the latest version is always on this page, with the date it was last updated.
                 </p>
               </section>
 
