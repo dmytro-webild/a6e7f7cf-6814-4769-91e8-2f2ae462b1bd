@@ -25,9 +25,9 @@ const FAQS: FaqItem[] = [
       "Yes. A professional business email is included with the Business Website.",
   },
   {
-    question: "Do I own my domain and website?",
+    question: "Do I need to know anything technical?",
     answer:
-      "Yes, absolutely. You retain 100% ownership of your domain, content, and brand assets.",
+      "No. We set up your domain, hosting and SSL and hand the site over ready to go.",
   },
 ];
 
