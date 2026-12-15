@@ -20,9 +20,9 @@ const FAQS: FaqItem[] = [
       "Keeping your site online and secure, plus small changes like new prices, hours, photos.",
   },
   {
-    question: "How long does it take to launch?",
+    question: "Can I get a professional business email?",
     answer:
-      "Most websites are handed over ready to go within 1 to 2 weeks after receiving your content and details.",
+      "Yes. A professional business email is included with the Business Website.",
   },
   {
     question: "Do I own my domain and website?",
