@@ -169,11 +169,11 @@ export default function HomePage() {
               href: "#contact"
             },
             {
-              name: "Online Service Style",
-              category: "Example Style: Online Services",
+              name: "Tradie & Plumbing Style",
+              category: "Example style: Trades & home services",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg?_wi=2",
-              videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4#_wi=2",
+              videoSrc: "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1797331731825-n1ewcirf.mp4",
               href: "#contact"
             },
             {
