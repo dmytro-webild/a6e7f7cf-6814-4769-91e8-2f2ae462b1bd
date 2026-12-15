@@ -28,7 +28,7 @@ export default function HomePage() {
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/ecommerce-dark.mp4"
           ]}
           intro={{
-            title: "",
+            title: "Websites for local businesses, handed over ready to go",
             description: "A family-run web studio building websites for local businesses across Australia, from cafes and garages to tradies and salons, handed over ready to go."
           }}
           chapters={[
@@ -126,7 +126,7 @@ export default function HomePage() {
       <div id="work" data-webild-section="ProjectsCurvedReel" data-webild-section-id="ProjectsCurvedReel-1" data-section="gallery" data-scene>
         <ProjectsCurvedReel
           label="Example styles"
-          linkText="Explore style"
+          linkText="Get this style"
           items={[
             {
               name: "Watchmaker Style",
