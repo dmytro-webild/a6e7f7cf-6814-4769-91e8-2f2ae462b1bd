@@ -166,8 +166,12 @@ const ContactSpotlightRoom = ({ label, title, description, email, phone, roomSrc
 
         {form.sent ? (
           <div className="w-full rounded-[1.5rem] md:rounded-3xl border border-white/15 bg-black/60 p-8 md:p-10 text-center backdrop-blur-xl shadow-2xl">
-            <h3 className="font-(family-name:--font-heading) text-2xl md:text-3xl font-medium text-white mb-2">Thank you!</h3>
-            <p className="text-white/70 text-sm md:text-base">Your enquiry has been sent. We'll be in touch soon.</p>
+            <h3 className="font-(family-name:--font-heading) text-2xl md:text-3xl font-medium text-white mb-2">
+              Thanks, we'll be in touch shortly
+            </h3>
+            <p className="text-white/70 text-sm md:text-base">
+              We've received your enquiry and will reply as soon as possible.
+            </p>
           </div>
         ) : (
           <form onSubmit={form.onSubmit} className="w-full text-left rounded-[1.5rem] md:rounded-3xl border border-white/12 bg-black/60 p-6 md:p-8 backdrop-blur-xl shadow-2xl flex flex-col gap-4">
