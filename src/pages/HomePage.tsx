@@ -170,7 +170,7 @@ export default function HomePage() {
             },
             {
               name: "Online Service Style",
-              category: "Example style: Trade & Services",
+              category: "Example Style: Online Services",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg?_wi=2",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4#_wi=2",
