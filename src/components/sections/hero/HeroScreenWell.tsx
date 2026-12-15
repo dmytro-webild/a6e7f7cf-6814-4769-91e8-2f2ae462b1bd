@@ -688,7 +688,10 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
         </div>
 
         <div ref={introRef} className="pointer-events-none invisible absolute inset-0 flex opacity-0 flex-col items-center justify-center gap-5 px-6 text-center text-white">
-          <MarkerText as="h1" trigger="manual" className="text-platinum font-(family-name:--font-heading) text-[clamp(3.75rem,17vw,9rem)] md:text-[clamp(3rem,9vw,9rem)] leading-[0.9] tracking-tight [filter:drop-shadow(0_10px_40px_rgba(0,0,0,0.65))]">{intro.title}</MarkerText>
+          <h1 className="sr-only">{intro.title || "Websites for local businesses, handed over ready to go"}</h1>
+          {intro.title ? (
+            <MarkerText as="div" trigger="manual" className="text-platinum font-(family-name:--font-heading) text-[clamp(3.75rem,17vw,9rem)] md:text-[clamp(3rem,9vw,9rem)] leading-[0.9] tracking-tight [filter:drop-shadow(0_10px_40px_rgba(0,0,0,0.65))]">{intro.title}</MarkerText>
+          ) : null}
           <p className="max-w-md text-base text-white/70 md:text-lg">{intro.description}</p>
           <p className="absolute inset-x-0 bottom-10 text-xs uppercase tracking-[0.25em] text-white/50 md:static md:mt-6">{scrollHint}</p>
         </div>

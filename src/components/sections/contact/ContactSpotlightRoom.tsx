@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import MarkerText from "@/components/kit/MarkerText";
+import { useSiteForm } from "@/components/kit/submitForm";
 
 type ContactSpotlightRoomProps = {
   label: string;
@@ -7,7 +8,7 @@ type ContactSpotlightRoomProps = {
   description: string;
   email: string;
   phone?: string;
-  cta: { text: string; href: string };
+  cta?: { text: string; href: string };
   roomSrc: string;
   roomAlt: string;
 };
@@ -17,9 +18,10 @@ const SPOT_STOPS = [0, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.7, 1];
 const SPOT_FOLLOW = 0.16;
 const spotFactor = (t: number) => SPOT_FLOOR + (1 - SPOT_FLOOR) * Math.pow(1 - Math.min(1, t), 4);
 
-const ContactSpotlightRoom = ({ label, title, description, email, phone, cta, roomSrc, roomAlt }: ContactSpotlightRoomProps) => {
+const ContactSpotlightRoom = ({ label, title, description, email, phone, roomSrc, roomAlt }: ContactSpotlightRoomProps) => {
   const sectionRef = useRef<HTMLElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const form = useSiteForm();
 
   useEffect(() => {
     const section = sectionRef.current;
@@ -133,35 +135,145 @@ const ContactSpotlightRoom = ({ label, title, description, email, phone, cta, ro
   }, [roomSrc]);
 
   return (
-    <section ref={sectionRef} className="relative h-svh min-h-[40rem] w-full overflow-hidden bg-black text-white" aria-label={label}>
+    <section ref={sectionRef} className="relative min-h-svh w-full overflow-hidden bg-black text-white py-28 md:py-40" aria-label={label}>
       <canvas ref={canvasRef} role="img" aria-label={roomAlt} className="absolute inset-0 size-full" />
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-black/70 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-black/80 via-black/50 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 via-black/50 to-transparent" />
 
-      <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center gap-6 px-6 pt-[14vh] text-center">
-        <p className="text-xs uppercase tracking-[0.25em] text-white/60">{label}</p>
-        <MarkerText as="h2" className="text-platinum font-(family-name:--font-heading) text-[clamp(3.5rem,9vw,9rem)] leading-[0.9] tracking-tight">
+      <div className="relative z-10 mx-auto flex max-w-2xl flex-col items-center gap-6 px-6 text-center">
+        <p className="text-xs uppercase tracking-[0.25em] text-white/50">{label}</p>
+        <MarkerText as="h2" className="text-platinum font-(family-name:--font-heading) text-[clamp(3rem,7vw,7rem)] leading-[0.9] tracking-tight">
           {title}
         </MarkerText>
-        <p className="max-w-lg text-base text-white/70 md:text-lg">{description}</p>
-        <div className="mt-2 flex flex-wrap items-center justify-center gap-3">
-          <a href={cta.href} className="rounded-full bg-white px-7 py-3.5 text-sm font-medium text-black transition-transform duration-300 hover:scale-[1.04]">
-            {cta.text}
-          </a>
+        <p className="max-w-lg text-base text-white/60 md:text-lg">{description}</p>
+
+        <div className="flex flex-wrap items-center justify-center gap-3 my-1">
           <a
             href={`mailto:${email}`}
-            className="rounded-full border border-white/25 px-7 py-3.5 text-sm font-medium text-white backdrop-blur-sm transition-colors duration-300 hover:bg-white/10"
+            className="rounded-full border border-white/15 bg-white/[0.05] px-6 py-2.5 text-sm font-medium text-white/90 backdrop-blur-md transition-colors duration-300 hover:border-white/30 hover:bg-white/12 hover:text-white"
           >
             {email}
           </a>
           {phone && (
             <a
               href={`tel:${phone.replace(/\s+/g, "")}`}
-              className="rounded-full border border-white/25 px-7 py-3.5 text-sm font-medium text-white backdrop-blur-sm transition-colors duration-300 hover:bg-white/10"
+              className="rounded-full border border-white/15 bg-white/[0.05] px-6 py-2.5 text-sm font-medium text-white/90 backdrop-blur-md transition-colors duration-300 hover:border-white/30 hover:bg-white/12 hover:text-white"
             >
               {phone}
             </a>
           )}
         </div>
+
+        {form.sent ? (
+          <div className="w-full rounded-[1.5rem] md:rounded-3xl border border-white/15 bg-black/60 p-8 md:p-10 text-center backdrop-blur-xl shadow-2xl">
+            <h3 className="font-(family-name:--font-heading) text-2xl md:text-3xl font-medium text-white mb-2">Thank you!</h3>
+            <p className="text-white/70 text-sm md:text-base">Your enquiry has been sent. We'll be in touch soon.</p>
+          </div>
+        ) : (
+          <form onSubmit={form.onSubmit} className="w-full text-left rounded-[1.5rem] md:rounded-3xl border border-white/12 bg-black/60 p-6 md:p-8 backdrop-blur-xl shadow-2xl flex flex-col gap-4">
+            {form.honeypot}
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label htmlFor="contact-name" className="block font-mono text-xs uppercase tracking-[0.2em] text-white/60 mb-1.5">
+                  Name
+                </label>
+                <input
+                  id="contact-name"
+                  type="text"
+                  name="name"
+                  required
+                  placeholder="Your name"
+                  className="w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-2.5 text-sm text-white placeholder:text-white/35 focus:border-white/50 focus:bg-white/[0.08] focus:outline-none transition-colors"
+                />
+              </div>
+
+              <div>
+                <label htmlFor="contact-business" className="block font-mono text-xs uppercase tracking-[0.2em] text-white/60 mb-1.5">
+                  Business name
+                </label>
+                <input
+                  id="contact-business"
+                  type="text"
+                  name="business_name"
+                  required
+                  placeholder="Your business name"
+                  className="w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-2.5 text-sm text-white placeholder:text-white/35 focus:border-white/50 focus:bg-white/[0.08] focus:outline-none transition-colors"
+                />
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label htmlFor="contact-phone" className="block font-mono text-xs uppercase tracking-[0.2em] text-white/60 mb-1.5">
+                  Phone
+                </label>
+                <input
+                  id="contact-phone"
+                  type="tel"
+                  name="phone"
+                  placeholder="Phone number"
+                  className="w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-2.5 text-sm text-white placeholder:text-white/35 focus:border-white/50 focus:bg-white/[0.08] focus:outline-none transition-colors"
+                />
+              </div>
+
+              <div>
+                <label htmlFor="contact-email" className="block font-mono text-xs uppercase tracking-[0.2em] text-white/60 mb-1.5">
+                  Email
+                </label>
+                <input
+                  id="contact-email"
+                  type="email"
+                  name="email"
+                  required
+                  placeholder="Email address"
+                  className="w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-2.5 text-sm text-white placeholder:text-white/35 focus:border-white/50 focus:bg-white/[0.08] focus:outline-none transition-colors"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label htmlFor="contact-website" className="block font-mono text-xs uppercase tracking-[0.2em] text-white/60 mb-1.5">
+                Do you have a website?
+              </label>
+              <select
+                id="contact-website"
+                name="has_website"
+                defaultValue="No"
+                className="w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-2.5 text-sm text-white focus:border-white/50 focus:bg-white/[0.08] focus:outline-none transition-colors [&>option]:bg-zinc-900 [&>option]:text-white cursor-pointer"
+              >
+                <option value="No">No</option>
+                <option value="Yes, but it needs replacing">Yes, but it needs replacing</option>
+              </select>
+            </div>
+
+            <div>
+              <label htmlFor="contact-message" className="block font-mono text-xs uppercase tracking-[0.2em] text-white/60 mb-1.5">
+                Message
+              </label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows={4}
+                required
+                placeholder="Tell us about your business or project..."
+                className="w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-2.5 text-sm text-white placeholder:text-white/35 focus:border-white/50 focus:bg-white/[0.08] focus:outline-none transition-colors resize-none"
+              />
+            </div>
+
+            {form.failed && (
+              <p className="text-xs text-red-400 mt-1">{form.error || "Failed to send message. Please try again."}</p>
+            )}
+
+            <button
+              type="submit"
+              disabled={form.sending}
+              className="mt-2 w-full rounded-full bg-white py-3.5 px-6 text-sm font-medium text-black transition-transform duration-300 hover:scale-[1.02] active:scale-[0.98] disabled:opacity-50 cursor-pointer"
+            >
+              {form.sending ? "Sending..." : "Send enquiry"}
+            </button>
+          </form>
+        )}
       </div>
     </section>
   );
