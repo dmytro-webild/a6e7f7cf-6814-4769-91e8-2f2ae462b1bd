@@ -10,7 +10,7 @@ export default function HomePage() {
     <>
       <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
         <HeroScreenWell
-          brand="Oorloff & Sons"
+          brand=""
           screens={[
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/watch-maison.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/car-showroom.mp4",
@@ -29,7 +29,7 @@ export default function HomePage() {
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/ecommerce-dark.mp4"
           ]}
           intro={{
-            title: "Oorloff & Sons",
+            title: "",
             description: "A family-run web studio building websites for local businesses across Australia, from cafes and garages to tradies and salons, handed over ready to go."
           }}
           chapters={[
