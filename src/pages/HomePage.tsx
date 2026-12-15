@@ -153,7 +153,7 @@ export default function HomePage() {
               href: "#contact"
             },
             {
-              name: "Craft Store Style",
+              name: "Bottle Shop Style",
               category: "Example style: Local Retail",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/craft-soda.jpg?_wi=2",
@@ -169,7 +169,7 @@ export default function HomePage() {
               href: "#contact"
             },
             {
-              name: "Tradie & Service Style",
+              name: "Online Service Style",
               category: "Example style: Trade & Services",
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg?_wi=2",
