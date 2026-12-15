@@ -1,7 +1,6 @@
 import HeroScreenWell from "@/components/sections/hero/HeroScreenWell";
 import ServicesParticleBento from "@/components/sections/features/ServicesParticleBento";
 import ProjectsCurvedReel from "@/components/sections/gallery/ProjectsCurvedReel";
-import MoreStylesSection from "@/components/sections/gallery/MoreStylesSection";
 import TestimonialDragCarousel from "@/components/sections/testimonial/TestimonialDragCarousel";
 import ContactSpotlightRoom from "@/components/sections/contact/ContactSpotlightRoom";
 
@@ -135,7 +134,7 @@ export default function HomePage() {
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/watch-maison.jpg?_wi=2",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/watch-maison.mp4#_wi=2",
-              href: "#more-styles"
+              href: "#contact"
             },
             {
               name: "Garage & Auto Style",
@@ -143,7 +142,7 @@ export default function HomePage() {
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/car-showroom.jpg?_wi=2",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/car-showroom.mp4#_wi=2",
-              href: "#more-styles"
+              href: "#contact"
             },
             {
               name: "Cafe & Drinks Style",
@@ -151,7 +150,7 @@ export default function HomePage() {
               year: "2026",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/prebiotic-soda.jpg?_wi=2",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/prebiotic-soda.mp4#_wi=2",
-              href: "#more-styles"
+              href: "#contact"
             },
             {
               name: "Craft Store Style",
@@ -159,7 +158,7 @@ export default function HomePage() {
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/craft-soda.jpg?_wi=2",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/craft-soda.mp4#_wi=2",
-              href: "#more-styles"
+              href: "#contact"
             },
             {
               name: "Salon & Hotel Style",
@@ -167,7 +166,7 @@ export default function HomePage() {
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/seaside-hotel.jpg?_wi=2",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/seaside-hotel.mp4#_wi=2",
-              href: "#more-styles"
+              href: "#contact"
             },
             {
               name: "Tradie & Service Style",
@@ -175,7 +174,7 @@ export default function HomePage() {
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/saas-product.jpg?_wi=2",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/saas-product.mp4#_wi=2",
-              href: "#more-styles"
+              href: "#contact"
             },
             {
               name: "Restaurant Style",
@@ -183,14 +182,10 @@ export default function HomePage() {
               year: "2025",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/poster/burger-restaurant.jpg?_wi=2",
               videoSrc: "https://storage.googleapis.com/webild/default/templates/web-design-studio/reel/burger-restaurant.mp4#_wi=2",
-              href: "#more-styles"
+              href: "#contact"
             }
           ]}
         />
-      </div>
-
-      <div id="more-styles" data-webild-section="MoreStylesSection" data-webild-section-id="MoreStylesSection-1" data-section="gallery">
-        <MoreStylesSection />
       </div>
 
       <div id="testimonials" data-webild-section="TestimonialDragCarousel" data-webild-section-id="TestimonialDragCarousel-1" data-section="testimonial">
