@@ -1,7 +1,9 @@
 import HeroScreenWell from "@/components/sections/hero/HeroScreenWell";
 import ServicesParticleBento from "@/components/sections/features/ServicesParticleBento";
+import HowItWorksSection from "@/components/sections/howitworks/HowItWorksSection";
 import ProjectsCurvedReel from "@/components/sections/gallery/ProjectsCurvedReel";
 import TestimonialDragCarousel from "@/components/sections/testimonial/TestimonialDragCarousel";
+import FaqAccordionSection from "@/components/sections/faq/FaqAccordionSection";
 import ContactSpotlightRoom from "@/components/sections/contact/ContactSpotlightRoom";
 
 export default function HomePage() {
@@ -123,6 +125,10 @@ export default function HomePage() {
         />
       </div>
 
+      <div id="how-it-works" data-webild-section="HowItWorksSection" data-webild-section-id="HowItWorksSection-1" data-section="how-it-works" data-scene>
+        <HowItWorksSection />
+      </div>
+
       <div id="work" data-webild-section="ProjectsCurvedReel" data-webild-section-id="ProjectsCurvedReel-1" data-section="gallery" data-scene>
         <ProjectsCurvedReel
           label="Example styles"
@@ -217,6 +223,10 @@ export default function HomePage() {
         />
       </div>
 
+      <div id="faq" data-webild-section="FaqAccordionSection" data-webild-section-id="FaqAccordionSection-1" data-section="faq">
+        <FaqAccordionSection />
+      </div>
+
       <div id="contact" data-webild-section="ContactSpotlightRoom" data-webild-section-id="ContactSpotlightRoom-1" data-section="contact" data-scene>
         <ContactSpotlightRoom
           label="Contact"
@@ -235,3 +245,4 @@ export default function HomePage() {
     </>
   );
 }
+
