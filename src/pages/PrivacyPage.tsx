@@ -17,7 +17,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
           <p className="text-xs md:text-sm font-mono tracking-[0.15em] text-white/40 uppercase mb-12">
-            Last updated: 12 December 2026
+            Last updated: 17 December 2026
           </p>
         </AppearOnScroll>
 
