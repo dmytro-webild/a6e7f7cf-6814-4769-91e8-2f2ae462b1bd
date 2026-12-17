@@ -12,7 +12,7 @@ const FAQS: FaqItem[] = [
   {
     question: "How much does a website cost?",
     answer:
-      "Starter websites are $500 to $700 and Business websites are $800 to $1,000, one-off, plus the $49/month care plan. Our first few clients get the launch price of $499.",
+      "Starter websites are $499 to $699 and Business websites are $799 to $1,299, one-off, plus the $49/month care plan. Ask about our website bargain: a Starter Website for $449.",
   },
   {
     question: "What does the $49 a month cover?",
