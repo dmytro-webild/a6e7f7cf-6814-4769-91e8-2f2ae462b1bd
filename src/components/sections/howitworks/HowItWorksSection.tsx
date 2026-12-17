@@ -80,9 +80,9 @@ export default function HowItWorksSection() {
         >
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle,rgba(255,255,255,0.06)_1px,transparent_1.5px)] [background-size:22px_22px] [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_80%)]" />
           <div className="relative z-10 flex flex-col gap-1">
-            <p className="font-mono text-xs uppercase tracking-[0.2em] text-white/40">Launch Offer</p>
+            <p className="font-mono text-xs uppercase tracking-[0.2em] text-white/40">Website bargain</p>
             <p className="font-(family-name:--font-heading) text-xl md:text-2xl font-normal text-white">
-              Launch offer: websites from $499 + $49/month care plan
+              Website bargain: websites from $449 + $49/month care plan
             </p>
           </div>
           <a
